@@ -1,0 +1,10 @@
+.dashboard {
+  padding: 40px;
+}
+
+.tile-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 30px;
+  margin-top: 40px;
+}

@@ -1,0 +1,102 @@
+.login-wrapper {
+  max-width: 760px;
+  margin: 80px auto;
+  background: white;
+  border: 1px solid #dcdcdc;
+  padding: 40px;
+}
+
+.login-title {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.login-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.login-row label {
+  width: 120px;
+  font-weight: 500;
+}
+
+.login-row input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.login-actions {
+  margin-top: 30px;
+}
+
+.login-actions button {
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.login-btn {
+  background: #3cc53c;
+  color: white;
+  margin-right: 10px;
+}
+
+.set-password-btn {
+  background: #0b4f8a;
+  color: white;
+}
+.login-wrapper {
+  max-width: 760px;
+  margin: 80px auto;
+  background: white;
+  border: 1px solid #dcdcdc;
+  padding: 40px;
+}
+
+.login-title {
+  font-size: 28px;
+  margin-bottom: 30px;
+}
+
+.login-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.login-row label {
+  width: 120px;
+  font-weight: 500;
+}
+
+.login-row input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.login-actions {
+  margin-top: 30px;
+}
+
+.login-actions button {
+  padding: 10px 20px;
+  font-size: 15px;
+  border: none;
+  cursor: pointer;
+}
+
+.login-btn {
+  background: #3cc53c;
+  color: white;
+  margin-right: 10px;
+}
+
+.set-password-btn {
+  background: #0b4f8a;
+  color: white;
+}
